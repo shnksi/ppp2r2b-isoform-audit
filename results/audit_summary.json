@@ -1,0 +1,550 @@
+{
+  "isoforms": {
+    "gene_symbol": "PPP2R2B",
+    "ensembl_gene_id": "ENSG00000156475",
+    "locus_grch38": "chr5:146580742-147084784 (-)",
+    "uniprot_isoform_count": 7,
+    "ensembl_transcript_count": 37,
+    "ensembl_biotype_counts": {
+      "nonsense_mediated_decay": 9,
+      "protein_coding": 23,
+      "protein_coding_CDS_not_defined": 5
+    },
+    "invariant_core_length_aa": 420,
+    "canonical_core_start_1based": 24,
+    "invariant_core_anchor": "ADIISTVEFNHT",
+    "isoform_summaries": [
+      {
+        "isoform_id": "Q00005-1",
+        "length_aa": 443,
+        "nterm_length_aa": 23,
+        "divergence_class": "Class A (canonical Bbeta1)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [
+          "ENST00000394409.8",
+          "ENST00000394411.9",
+          "ENST00000885029.2",
+          "ENST00000885030.2",
+          "ENST00000885031.2",
+          "ENST00000885032.2",
+          "ENST00000885033.2",
+          "ENST00000885034.2",
+          "ENST00000928166.2",
+          "ENST00000928167.2",
+          "ENST00000946776.2",
+          "ENST00000946777.2",
+          "ENST00000946778.2",
+          "ENST00000946779.2"
+        ],
+        "matched_refseq_ids": [
+          "NM_001428277.1",
+          "NM_001428279.1",
+          "NM_181675.4",
+          "NM_181677.2"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-2",
+        "length_aa": 446,
+        "nterm_length_aa": 26,
+        "divergence_class": "Class A (alternative N-terminal exon replacement)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [
+          "ENST00000336640.11"
+        ],
+        "matched_refseq_ids": [
+          "NM_181676.3"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-3",
+        "length_aa": 449,
+        "nterm_length_aa": 29,
+        "divergence_class": "Class A (alternative N-terminal exon replacement)",
+        "retains_velcro_motif": true,
+        "matched_ensembl_transcripts": [
+          "ENST00000504198.6"
+        ],
+        "matched_refseq_ids": [
+          "NM_001271899.1"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-4",
+        "length_aa": 501,
+        "nterm_length_aa": 81,
+        "divergence_class": "Class B (upstream extension of Bbeta1)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [
+          "ENST00000394413.8"
+        ],
+        "matched_refseq_ids": [
+          "NM_001271900.2"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-5",
+        "length_aa": 509,
+        "nterm_length_aa": 89,
+        "divergence_class": "Class B (upstream extension of Bbeta1)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [
+          "ENST00000394414.6"
+        ],
+        "matched_refseq_ids": [
+          "NM_181674.3"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-6",
+        "length_aa": 432,
+        "nterm_length_aa": 12,
+        "divergence_class": "Class A (alternative N-terminal exon replacement)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [
+          "ENST00000453001.6",
+          "ENST00000508545.7"
+        ],
+        "matched_refseq_ids": [
+          "NM_001271948.2",
+          "NM_181678.2"
+        ]
+      },
+      {
+        "isoform_id": "Q00005-7",
+        "length_aa": 549,
+        "nterm_length_aa": 129,
+        "divergence_class": "Class B (upstream extension of Bbeta1)",
+        "retains_velcro_motif": false,
+        "matched_ensembl_transcripts": [],
+        "matched_refseq_ids": []
+      }
+    ]
+  },
+  "structure": {
+    "contact_cutoff_angstrom": 4.5,
+    "paralog_pdb_counts": {
+      "PPP2R2A": 10,
+      "PPP2R2B": 0,
+      "PPP2R2C": 0,
+      "PPP2R2D": 0
+    },
+    "q00005_seqsearch_90_count": 0,
+    "q00005_seqsearch_80_count": 10,
+    "full_length_b55a_b55b_identity_pct": 85.33,
+    "union_contacts_a_count": 48,
+    "union_contacts_c_cryoem_count": 31,
+    "union_contacts_d_count": 28,
+    "zone_conservation": [
+      {
+        "zone_name": "Alternatively spliced N-terminal region (B55a 1-27 / B55b 1-23)",
+        "b55a_residue_count": 27,
+        "aligned_pair_count": 4,
+        "identical_count": 3,
+        "identity_pct": 11.11,
+        "overlap_with_alt_nterm": 27,
+        "notes": "Divergent N-terminal exon prior to invariant ADIIST core (27 aa in B55a, 23 aa in B55b-1; 4 aligned non-gap pairs, 3 identical: M1/M1, A2/A21, E27/E23; 1 mismatch: G3/T22)"
+      },
+      {
+        "zone_name": "Invariant WD40 core (all 420 residues, B55a 28-447)",
+        "b55a_residue_count": 420,
+        "aligned_pair_count": 420,
+        "identical_count": 375,
+        "identity_pct": 89.29,
+        "overlap_with_alt_nterm": 0,
+        "notes": "100% shared across all 7 PPP2R2B isoforms"
+      },
+      {
+        "zone_name": "Non-interface WD40 core (excluding A/C/D contacts)",
+        "b55a_residue_count": 321,
+        "aligned_pair_count": 321,
+        "identical_count": 285,
+        "identity_pct": 88.79,
+        "overlap_with_alt_nterm": 0,
+        "notes": "WD40 propeller residues outside <4.5 A contact with PP2A-A, PP2A-C, p107, or FAM122A"
+      },
+      {
+        "zone_name": "PP2A-A (PPP2R1A) scaffold interface (union across 4 PDBs)",
+        "b55a_residue_count": 48,
+        "aligned_pair_count": 48,
+        "identical_count": 42,
+        "identity_pct": 87.5,
+        "overlap_with_alt_nterm": 0,
+        "notes": "Direct <4.5 A heavy-atom contacts with PR65alpha scaffold subunit"
+      },
+      {
+        "zone_name": "PP2A-C (PPP2CA) catalytic interface (Cryo-EM union: 8SO0/9C6B/9MZW)",
+        "b55a_residue_count": 31,
+        "aligned_pair_count": 31,
+        "identical_count": 28,
+        "identity_pct": 90.32,
+        "overlap_with_alt_nterm": 0,
+        "notes": "Includes methylated PPP2CA C-terminal tail (294-309) absent in X-ray 3DW8"
+      },
+      {
+        "zone_name": "p107 (RBL1) substrate interface (9C6B chain D)",
+        "b55a_residue_count": 23,
+        "aligned_pair_count": 23,
+        "identical_count": 23,
+        "identity_pct": 100.0,
+        "overlap_with_alt_nterm": 0,
+        "notes": "Physiological substrate bound in B55 substrate groove (2.60 A Cryo-EM)"
+      },
+      {
+        "zone_name": "FAM122A inhibitor interface (8SO0 chain D)",
+        "b55a_residue_count": 17,
+        "aligned_pair_count": 17,
+        "identical_count": 17,
+        "identity_pct": 100.0,
+        "overlap_with_alt_nterm": 0,
+        "notes": "Physiological PP2A-B55 inhibitor peptide (2.80 A Cryo-EM)"
+      },
+      {
+        "zone_name": "Substrate/inhibitor contact union (9C6B D U 8SO0 D)",
+        "b55a_residue_count": 28,
+        "aligned_pair_count": 28,
+        "identical_count": 28,
+        "identity_pct": 100.0,
+        "overlap_with_alt_nterm": 0,
+        "notes": "Combined experimentally resolved B55 substrate/inhibitor pocket"
+      },
+      {
+        "zone_name": "Classical acidic substrate-binding groove (Xu et al. 2008)",
+        "b55a_residue_count": 9,
+        "aligned_pair_count": 9,
+        "identical_count": 9,
+        "identity_pct": 100.0,
+        "overlap_with_alt_nterm": 1,
+        "notes": "9 acidic residues (E27, E93, E94, D116, D197, E223, E283, E338, D340); note E27 maps to Q00005-1 E23 (replaced by K12 in Q00005-6)"
+      }
+    ],
+    "interface_mismatches": [
+      {
+        "b55a_pos": 105,
+        "b55a_aa": "K",
+        "b55b_pos": 101,
+        "b55b_aa": "Q",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      },
+      {
+        "b55a_pos": 143,
+        "b55a_aa": "Y",
+        "b55b_pos": 139,
+        "b55b_aa": "L",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      },
+      {
+        "b55a_pos": 147,
+        "b55a_aa": "T",
+        "b55b_pos": 143,
+        "b55b_aa": "A",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      },
+      {
+        "b55a_pos": 149,
+        "b55a_aa": "V",
+        "b55b_pos": 145,
+        "b55b_aa": "I",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      },
+      {
+        "b55a_pos": 157,
+        "b55a_aa": "F",
+        "b55b_pos": 153,
+        "b55b_aa": "L",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      },
+      {
+        "b55a_pos": 204,
+        "b55a_aa": "H",
+        "b55b_pos": 200,
+        "b55b_aa": "N",
+        "interfaces": [
+          "PP2A-C"
+        ]
+      },
+      {
+        "b55a_pos": 209,
+        "b55a_aa": "D",
+        "b55b_pos": 205,
+        "b55b_aa": "N",
+        "interfaces": [
+          "PP2A-C"
+        ]
+      },
+      {
+        "b55a_pos": 210,
+        "b55a_aa": "R",
+        "b55b_pos": 206,
+        "b55b_aa": "Q",
+        "interfaces": [
+          "PP2A-C"
+        ]
+      },
+      {
+        "b55a_pos": 237,
+        "b55a_aa": "N",
+        "b55b_pos": 233,
+        "b55b_aa": "H",
+        "interfaces": [
+          "PP2A-A"
+        ]
+      }
+    ]
+  },
+  "alphafold": {
+    "q00005_isoform_count": 7,
+    "models": [
+      {
+        "uniprot_accession": "Q00005",
+        "entry_id": "AF-Q00005-F1",
+        "model_version": 6,
+        "length_aa": 443,
+        "nterm_length_aa": 23,
+        "global_plddt_api": 90.5,
+        "nterm_plddt_mean": 40.57,
+        "nterm_plddt_median": 32.88,
+        "core_plddt_mean": 93.22,
+        "intra_core_pae_mean": 5.8,
+        "intra_nterm_pae_mean": 12.97,
+        "inter_nterm_core_pae_mean": 23.23,
+        "nterm_residues_contacting_core": 3,
+        "core_ca_rmsd_vs_9c6b": 1.0,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "Q00005-2",
+        "entry_id": "AF-Q00005-2-F1",
+        "model_version": 6,
+        "length_aa": 446,
+        "nterm_length_aa": 26,
+        "global_plddt_api": 90.44,
+        "nterm_plddt_mean": 60.66,
+        "nterm_plddt_median": 60.56,
+        "core_plddt_mean": 92.27,
+        "intra_core_pae_mean": 5.99,
+        "intra_nterm_pae_mean": 13.73,
+        "inter_nterm_core_pae_mean": 19.2,
+        "nterm_residues_contacting_core": 15,
+        "core_ca_rmsd_vs_9c6b": 1.59,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "Q00005-3",
+        "entry_id": "AF-Q00005-3-F1",
+        "model_version": 6,
+        "length_aa": 449,
+        "nterm_length_aa": 29,
+        "global_plddt_api": 91.94,
+        "nterm_plddt_mean": 67.95,
+        "nterm_plddt_median": 72.75,
+        "core_plddt_mean": 93.59,
+        "intra_core_pae_mean": 5.77,
+        "intra_nterm_pae_mean": 13.41,
+        "inter_nterm_core_pae_mean": 13.67,
+        "nterm_residues_contacting_core": 21,
+        "core_ca_rmsd_vs_9c6b": 1.66,
+        "velcro_ca_rmsd_vs_9c6b": 0.69
+      },
+      {
+        "uniprot_accession": "Q00005-4",
+        "entry_id": "AF-Q00005-4-F1",
+        "model_version": 6,
+        "length_aa": 501,
+        "nterm_length_aa": 81,
+        "global_plddt_api": 84.44,
+        "nterm_plddt_mean": 41.23,
+        "nterm_plddt_median": 32.41,
+        "core_plddt_mean": 92.78,
+        "intra_core_pae_mean": 6.18,
+        "intra_nterm_pae_mean": 21.63,
+        "inter_nterm_core_pae_mean": 22.73,
+        "nterm_residues_contacting_core": 22,
+        "core_ca_rmsd_vs_9c6b": 1.2,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "Q00005-5",
+        "entry_id": "AF-Q00005-5-F1",
+        "model_version": 6,
+        "length_aa": 509,
+        "nterm_length_aa": 89,
+        "global_plddt_api": 83.5,
+        "nterm_plddt_mean": 40.67,
+        "nterm_plddt_median": 32.72,
+        "core_plddt_mean": 92.6,
+        "intra_core_pae_mean": 6.37,
+        "intra_nterm_pae_mean": 21.91,
+        "inter_nterm_core_pae_mean": 23.39,
+        "nterm_residues_contacting_core": 20,
+        "core_ca_rmsd_vs_9c6b": 1.67,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "Q00005-6",
+        "entry_id": "AF-Q00005-6-F1",
+        "model_version": 6,
+        "length_aa": 432,
+        "nterm_length_aa": 12,
+        "global_plddt_api": 91.94,
+        "nterm_plddt_mean": 48.21,
+        "nterm_plddt_median": 38.52,
+        "core_plddt_mean": 93.19,
+        "intra_core_pae_mean": 6.1,
+        "intra_nterm_pae_mean": 7.25,
+        "inter_nterm_core_pae_mean": 19.63,
+        "nterm_residues_contacting_core": 3,
+        "core_ca_rmsd_vs_9c6b": 1.02,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "Q00005-7",
+        "entry_id": "AF-Q00005-7-F1",
+        "model_version": 6,
+        "length_aa": 549,
+        "nterm_length_aa": 129,
+        "global_plddt_api": 79.62,
+        "nterm_plddt_mean": 38.33,
+        "nterm_plddt_median": 33.03,
+        "core_plddt_mean": 92.27,
+        "intra_core_pae_mean": 6.3,
+        "intra_nterm_pae_mean": 23.69,
+        "inter_nterm_core_pae_mean": 25.19,
+        "nterm_residues_contacting_core": 21,
+        "core_ca_rmsd_vs_9c6b": 1.64,
+        "velcro_ca_rmsd_vs_9c6b": null
+      },
+      {
+        "uniprot_accession": "P63151",
+        "entry_id": "AF-P63151-F1",
+        "model_version": 6,
+        "length_aa": 447,
+        "nterm_length_aa": 27,
+        "global_plddt_api": 92.31,
+        "nterm_plddt_mean": 71.3,
+        "nterm_plddt_median": 82.31,
+        "core_plddt_mean": 93.63,
+        "intra_core_pae_mean": 5.96,
+        "intra_nterm_pae_mean": 11.41,
+        "inter_nterm_core_pae_mean": 11.84,
+        "nterm_residues_contacting_core": 15,
+        "core_ca_rmsd_vs_9c6b": 1.46,
+        "velcro_ca_rmsd_vs_9c6b": 0.39
+      }
+    ]
+  },
+  "variants": {
+    "gnomad_ppp2r2b": {
+      "gene_symbol": "PPP2R2B",
+      "ensembl_gene_id": "ENSG00000156475",
+      "canonical_transcript": "ENST00000394411",
+      "mane_select_ensembl": "ENST00000394411",
+      "mane_select_refseq": "NM_181675",
+      "pli": 1.0,
+      "exp_lof": 46.05,
+      "obs_lof": 5,
+      "oe_lof": 0.1086,
+      "oe_lof_lower": 0.0567,
+      "oe_lof_upper_loeuf": 0.2283,
+      "lof_z": 5.13,
+      "exp_mis": 575.02,
+      "obs_mis": 367,
+      "oe_mis": 0.6382,
+      "oe_mis_lower": 0.5861,
+      "oe_mis_upper": 0.6958,
+      "mis_z": 3.7,
+      "exp_syn": 206.71,
+      "obs_syn": 215,
+      "oe_syn": 1.0401,
+      "syn_z": -0.34
+    },
+    "gnomad_ppp2r2a_control": {
+      "gene_symbol": "PPP2R2A",
+      "ensembl_gene_id": "ENSG00000221914",
+      "canonical_transcript": "ENST00000380737",
+      "mane_select_ensembl": "ENST00000380737",
+      "mane_select_refseq": "NM_002717",
+      "pli": 1.0,
+      "exp_lof": 53.22,
+      "obs_lof": 9,
+      "oe_lof": 0.1691,
+      "oe_lof_lower": 0.1019,
+      "oe_lof_upper_loeuf": 0.2951,
+      "lof_z": 5.14,
+      "exp_mis": 534.64,
+      "obs_mis": 235,
+      "oe_mis": 0.4395,
+      "oe_mis_lower": 0.3952,
+      "oe_mis_upper": 0.4897,
+      "mis_z": 5.53,
+      "exp_syn": 174.15,
+      "obs_syn": 169,
+      "oe_syn": 0.9704,
+      "syn_z": 0.23
+    },
+    "uniprot_disease_acronym": "SCA12",
+    "uniprot_natural_variants": [
+      {
+        "position_q00005": 36,
+        "ref_aa": "G",
+        "alt_aa": "V",
+        "description": "in dbSNP:rs11547494",
+        "mapped_b55a_pos": 40,
+        "structural_zone": "WD40 core (non-interface)",
+        "min_dist_pp2a_a": 14.39,
+        "min_dist_pp2a_c": 27.58,
+        "min_dist_p107_d": 31.75
+      },
+      {
+        "position_q00005": 138,
+        "ref_aa": "R",
+        "alt_aa": "P",
+        "description": "found in a patient with moderate intellectual disability, autism and intractable epilepsy; uncertain significance",
+        "mapped_b55a_pos": 142,
+        "structural_zone": "WD40 core (non-interface)",
+        "min_dist_pp2a_a": 9.13,
+        "min_dist_pp2a_c": 26.98,
+        "min_dist_p107_d": 55.28
+      }
+    ],
+    "clinvar_total_count": 138,
+    "clinvar_single_gene_pathogenic_count": 0,
+    "clinvar_multigene_cnv_pathogenic_count": 12,
+    "clinvar_by_significance": {
+      "Uncertain significance": 71,
+      "Likely benign": 24,
+      "Unclassified / blank": 14,
+      "Pathogenic": 12,
+      "Benign": 10,
+      "Conflicting classifications of pathogenicity": 4,
+      "no classifications from unflagged records": 2,
+      "not provided": 1
+    },
+    "clinvar_by_type": {
+      "single nucleotide variant": 102,
+      "Microsatellite": 11,
+      "copy number gain": 11,
+      "copy number loss": 8,
+      "Deletion": 5,
+      "Duplication": 1
+    },
+    "clinvar_coding_nm181675_total": 85,
+    "clinvar_coding_by_zone": {
+      "WD40 core (non-interface)": 63,
+      "PP2A-A interface": 12,
+      "Alt N-terminal exon (1-23)": 4,
+      "PP2A-C interface": 3,
+      "Substrate/Inhibitor groove": 3
+    }
+  }
+}

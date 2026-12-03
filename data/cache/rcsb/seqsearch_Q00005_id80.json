@@ -1,0 +1,36 @@
+{
+  "query_id" : "8c8dca13-28ee-4fd4-9a21-49a14788d48c",
+  "result_type" : "polymer_entity",
+  "total_count" : 10,
+  "result_set" : [ {
+    "identifier" : "3DW8_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "8SO0_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "8TTB_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "8TWE_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "8UO5_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9C6B_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9C7T_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9MZW_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9N0Y_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9N0Z_2",
+    "score" : 1.0
+  } ]
+}

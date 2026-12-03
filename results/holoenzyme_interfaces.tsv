@@ -1,0 +1,6 @@
+pdb_id	assembly_label	chain_a	chain_b	chain_c	chain_d	partner_d_label	b55a_observed_count	b55a_full_length	b55a_missing_ranges	pp2a_c_max_observed_res	pp2a_c_tail_resolved	n_contacts_a	contacts_a_identical	contacts_a_identity_pct	n_contacts_c	contacts_c_identical	contacts_c_identity_pct	n_contacts_d	contacts_d_identical	contacts_d_identity_pct	contacts_in_alt_nterm_count	n_velcro_core_contacts
+3DW8	X-ray apo/MCLR (copy 1)	A	B	C		none	421	447	1-7; 60-64; 138-145; 273-277; 447	293	False	41	36	87.8	2	2	100.0	0	0		0	32
+3DW8	X-ray apo/MCLR (copy 2, NCS)	D	E	F		none	421	447	1-7; 60-64; 138-145; 273-277; 447	293	False	37	34	91.89	2	2	100.0	0	0		0	31
+8SO0	Cryo-EM +FAM122A inhibitor	A	B	C	D	FAM122A (inhibitor)	423	447	1-7; 21-25; 61-65; 273-275; 400-402; 447	309	True	37	34	91.89	22	19	86.36	17	17	100.0	0	31
+9C6B	Cryo-EM +p107 substrate	A	B	C	D	p107 / RBL1 (substrate)	434	447	1-7; 61-65; 447	309	True	38	33	86.84	26	23	88.46	23	23	100.0	0	31
+9MZW	Cryo-EM apo holoenzyme	A	B	C		none	432	447	1-8; 400-406	309	True	40	37	92.5	19	16	84.21	0	0		0	21

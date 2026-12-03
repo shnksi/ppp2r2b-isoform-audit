@@ -1,0 +1,610 @@
+{
+  "alphafold/AF-P63151-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P63151-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "9d2c84a17f7353fb2520769c74ff28f95de554e54e4900e4d98f5e234ebd8605",
+    "size_bytes": 429651,
+    "fetched_utc": "2026-12-03T00:32:47+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-P63151-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P63151-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "71214d9e83f125b7278582d47ed1f41ba147d8f158746cca5fe1ea4374e97c20",
+    "size_bytes": 441917,
+    "fetched_utc": "2026-12-03T00:32:48+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-P63151-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P63151-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "bbd1818c45c79a939e40a978db2ceeb8a8a438d6babae56982c1bedf4265ddcf",
+    "size_bytes": 6162,
+    "fetched_utc": "2026-12-03T00:32:49+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-2-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-2-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "f5c6b24446d962bafd2385f67e8c83f099146e781bfd7165eddd162616544d7f",
+    "size_bytes": 439488,
+    "fetched_utc": "2026-12-03T00:32:45+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-2-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-2-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "8cf9ff735ba195a7298511cc6f4175fb575fc7451c9b1718d338efb41d6469cb",
+    "size_bytes": 450019,
+    "fetched_utc": "2026-12-03T00:32:46+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-2-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-2-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "508f35a666c23b1ddf4a12245e5ec7c8ffec4c9961a8b8b5165774a4bb14e020",
+    "size_bytes": 6131,
+    "fetched_utc": "2026-12-03T00:32:46+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-3-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-3-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "8cf80ba5807b1d0dd06fe84cbe6e74b2e1e3158ae09cc2f5cf1e217f4d06bdea",
+    "size_bytes": 440091,
+    "fetched_utc": "2026-12-03T00:32:42+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-3-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-3-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "5f116601b147e92fe6db3e62fa25280ee0fb126b56e77bc95f35058108db41bd",
+    "size_bytes": 447491,
+    "fetched_utc": "2026-12-03T00:32:43+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-3-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-3-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "32ba677a4807eaf42970d359e907ed9f1b2990cb9b6c1fc73f380d627b482256",
+    "size_bytes": 6188,
+    "fetched_utc": "2026-12-03T00:32:43+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-4-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-4-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "ef1b2977a2bca5a0055b124377c8e018681e9bf3573ee312b8526bce568f388b",
+    "size_bytes": 488490,
+    "fetched_utc": "2026-12-03T00:32:38+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-4-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-4-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "4574de0bf4da9978b749d4332f2c445867972c7d5b3fcd164633581480d87526",
+    "size_bytes": 603197,
+    "fetched_utc": "2026-12-03T00:32:39+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-4-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-4-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "54fac7af65dc1078439bbf2575168dbb26bb6900950df1f0aad486dd8668dafc",
+    "size_bytes": 6912,
+    "fetched_utc": "2026-12-03T00:32:40+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-5-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-5-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "2713444c73f2ab5019a1cb15971783510224bcfc170fc212d040f7ddc65c2b8c",
+    "size_bytes": 495443,
+    "fetched_utc": "2026-12-03T00:32:35+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-5-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-5-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "0716bd68d857c336679ea60e06f1186b477317642a32210d2eed6ddd338dcd1b",
+    "size_bytes": 629716,
+    "fetched_utc": "2026-12-03T00:32:36+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-5-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-5-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "e44339eebd42f140f476536e701163fd3e6e3a518880cc519c42fe9cbf6af891",
+    "size_bytes": 7020,
+    "fetched_utc": "2026-12-03T00:32:37+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-6-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-6-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "c4faacb46d3b77a38f446ab6d9cb01ed20818f22392e1e983f7ef629e9393ee5",
+    "size_bytes": 425541,
+    "fetched_utc": "2026-12-03T00:32:32+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-6-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-6-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "ab0652c1ee77891cf04171165ab2123fa29840ff5a6b36bef1962b0f0a437e9d",
+    "size_bytes": 416195,
+    "fetched_utc": "2026-12-03T00:32:33+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-6-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-6-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "f1b6a1633166cc6d63d7fdca4e0f5acbaaa159178216da3b2facb91f4ed603f1",
+    "size_bytes": 5944,
+    "fetched_utc": "2026-12-03T00:32:33+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-7-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-7-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "ca09e7996249af3b18fd8bac683bf89d31e981cb7dac55221a651ebc68b7a6a8",
+    "size_bytes": 524769,
+    "fetched_utc": "2026-12-03T00:32:29+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-7-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-7-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "32bcc54c2e57215d16d77b7512fe52e4032dda13632ce0dd835920399e023987",
+    "size_bytes": 755319,
+    "fetched_utc": "2026-12-03T00:32:30+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-7-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-7-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "1ac156740b749376a96160b0b8f6423285ec731399afac75910b1d4653368364",
+    "size_bytes": 7589,
+    "fetched_utc": "2026-12-03T00:32:31+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-F1.cif": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-F1-model_v6.cif",
+    "method": "GET",
+    "sha256": "9daddc06066f3c8df2de1c6644a4351bbec93ffa941782ba5145d18b57b43a9d",
+    "size_bytes": 429661,
+    "fetched_utc": "2026-12-03T00:32:26+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-F1_pae.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-F1-predicted_aligned_error_v6.json",
+    "method": "GET",
+    "sha256": "92540d2939c328dec7d5524369855ebd75fa731d3fa489d8f5d093a38b474580",
+    "size_bytes": 441257,
+    "fetched_utc": "2026-12-03T00:32:27+00:00",
+    "status_code": 200
+  },
+  "alphafold/AF-Q00005-F1_plddt.json": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q00005-F1-confidence_v6.json",
+    "method": "GET",
+    "sha256": "8ae34c506d8686b983b206c8f330ba7a4926041242770e1f7270ae3799b26f02",
+    "size_bytes": 6109,
+    "fetched_utc": "2026-12-03T00:32:27+00:00",
+    "status_code": 200
+  },
+  "alphafold/api_P63151.json": {
+    "url": "https://alphafold.ebi.ac.uk/api/prediction/P63151",
+    "method": "GET",
+    "sha256": "26f18e11ba6a0d2b2f2af64c35a5f4e3dce7532e8e4dd0d9f773203d9a021816",
+    "size_bytes": 5103,
+    "fetched_utc": "2026-12-03T00:29:11+00:00",
+    "status_code": 200
+  },
+  "alphafold/api_Q00005.json": {
+    "url": "https://alphafold.ebi.ac.uk/api/prediction/Q00005",
+    "method": "GET",
+    "sha256": "ff48b8a3cb138c763e060adae11a2cc7cf4aa89073a028373f2d6e742b20b264",
+    "size_bytes": 17586,
+    "fetched_utc": "2026-12-03T00:29:10+00:00",
+    "status_code": 200
+  },
+  "clinvar/esearch_PPP2R2B.json": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "method": "GET",
+    "sha256": "f2256c7d422de2518c221381607e72507096a7d0577edc3a5b214e4e83b8e24c",
+    "size_bytes": 1619,
+    "fetched_utc": "2026-12-03T00:29:24+00:00",
+    "status_code": 200
+  },
+  "clinvar/esummary_PPP2R2B.json": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
+    "method": "GET",
+    "sha256": "3a4dabe433e830406accc8d3d972bcb8df081e6bb1e4918b04630120600b0bc7",
+    "size_bytes": 997533,
+    "fetched_utc": "2026-12-03T00:31:27+00:00",
+    "status_code": 200
+  },
+  "ensembl/ENSG00000156475.json": {
+    "url": "https://rest.ensembl.org/lookup/id/ENSG00000156475",
+    "method": "GET",
+    "sha256": "72d12922d9506ea1825fb46e3a9226d06a4f6fd2b644bde10cd40f095b13e645",
+    "size_bytes": 84217,
+    "fetched_utc": "2026-12-03T00:29:09+00:00",
+    "status_code": 200
+  },
+  "ensembl/coding_proteins.json": {
+    "url": "https://rest.ensembl.org/sequence/id",
+    "method": "POST",
+    "sha256": "a736f00cc88dbc9072485cd23106f7401f77e6b24ad2454ec718ce686f1354d5",
+    "size_bytes": 11072,
+    "fetched_utc": "2026-12-03T00:30:23+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000336640.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000336640",
+    "method": "GET",
+    "sha256": "39a8728b90d22855d516a9cd5a350d4d0ac0e68d22b0367bd38d99e06242eaaf",
+    "size_bytes": 4857,
+    "fetched_utc": "2026-12-03T00:30:58+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000394409.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000394409",
+    "method": "GET",
+    "sha256": "13586b02999205807012d90b6ca350d10fedc7be28ffdd951b5ce2e0382e9b91",
+    "size_bytes": 4866,
+    "fetched_utc": "2026-12-03T00:30:42+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000394411.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000394411",
+    "method": "GET",
+    "sha256": "d5092bf593dfbe2bf78a8c5daa507bb24d2a6a9d6521c2ec4f934badf649856d",
+    "size_bytes": 5084,
+    "fetched_utc": "2026-12-03T00:30:36+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000394413.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000394413",
+    "method": "GET",
+    "sha256": "a456655c23f86e0d6441e69fced898da7f3bc251f93137e93eb97ec86b053d98",
+    "size_bytes": 4864,
+    "fetched_utc": "2026-12-03T00:30:59+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000394414.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000394414",
+    "method": "GET",
+    "sha256": "3f724caf19ee84261f63dcf1252a43305e174b189430b4ce5fc004e12620abd8",
+    "size_bytes": 4857,
+    "fetched_utc": "2026-12-03T00:30:54+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000453001.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000453001",
+    "method": "GET",
+    "sha256": "862840eaa415010e116ca2eb3a70e6e8474dfb0d0a69dd95a4f23bec8fe7cfbc",
+    "size_bytes": 5245,
+    "fetched_utc": "2026-12-03T00:30:55+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000504198.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000504198",
+    "method": "GET",
+    "sha256": "29c176536ddbeb13173d411fe0aa34b722a7b67565fa8bcf88e650775a05a360",
+    "size_bytes": 4861,
+    "fetched_utc": "2026-12-03T00:30:58+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000508545.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000508545",
+    "method": "GET",
+    "sha256": "5168ef59be30866064b1716b0da6f16a04eda84594d1dfaa6642322d7f77ec6b",
+    "size_bytes": 4477,
+    "fetched_utc": "2026-12-03T00:30:50+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885029.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885029",
+    "method": "GET",
+    "sha256": "f2af9b8cb5c836ec8496305c4b5b06f02c6593b69f141e05142987931cee642b",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:00+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885030.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885030",
+    "method": "GET",
+    "sha256": "95b5cea278edbd2cd4ed77bd574a109c89cbc731f6f48923eec51c8e3fb60587",
+    "size_bytes": 1527,
+    "fetched_utc": "2026-12-03T00:31:02+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885031.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885031",
+    "method": "GET",
+    "sha256": "2403231e51c5bd65fa6892aaf91b9b58fb5409574665ddbf414632b7c9652244",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:05+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885032.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885032",
+    "method": "GET",
+    "sha256": "86c6aee35da7ccf0899383ecf270cd621cc812e35fa6545e8cb31100d419adc6",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:05+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885033.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885033",
+    "method": "GET",
+    "sha256": "d845e193159611fab68be83561897a9148dbf8c7db52fc64935c1f82840fc4cb",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:05+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000885034.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000885034",
+    "method": "GET",
+    "sha256": "5aae56afeb2e870ae45daf06c62b260a07703d9901a42476e969e7af1034faed",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:06+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000928166.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000928166",
+    "method": "GET",
+    "sha256": "404bb77a17972a22c3ab894f9352410ceceeb07f2a8df9855f3b2d767f067ca0",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:06+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000928167.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000928167",
+    "method": "GET",
+    "sha256": "61bac5bbfa31164b566781be327f3cada0e8f859e34127d3737c19ca4c615cad",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:09+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000946776.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000946776",
+    "method": "GET",
+    "sha256": "a5c67df022a651602c7aac5a35c74bc89754daf2c2184036cbcfc7fe888198a5",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:09+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000946777.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000946777",
+    "method": "GET",
+    "sha256": "2c3c13068683928779cc467b4c746180f9acec150047d748853e87a8924c27d3",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:11+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000946778.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000946778",
+    "method": "GET",
+    "sha256": "b6225442405dbbe176109d6a6c41d04ca4182b10451343c58c5d7ae3e4a4769c",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:15+00:00",
+    "status_code": 200
+  },
+  "ensembl/xrefs_ENST00000946779.json": {
+    "url": "https://rest.ensembl.org/xrefs/id/ENST00000946779",
+    "method": "GET",
+    "sha256": "fd0ca22b72458d1d2a202c21603bde97498213d4efa2c97b7e0d06c6d80d1853",
+    "size_bytes": 1308,
+    "fetched_utc": "2026-12-03T00:31:24+00:00",
+    "status_code": 200
+  },
+  "gnomad/constraint_PPP2R2A.json": {
+    "url": "https://gnomad.broadinstitute.org/api",
+    "method": "POST",
+    "sha256": "cbb79a3182023d041b4aa2979694f8afae137b794712777b2fd7feaf8bf60c8b",
+    "size_bytes": 677,
+    "fetched_utc": "2026-12-03T00:29:23+00:00",
+    "status_code": 200
+  },
+  "gnomad/constraint_PPP2R2B.json": {
+    "url": "https://gnomad.broadinstitute.org/api",
+    "method": "POST",
+    "sha256": "a48369dd86c21148a56118e372dc73a5576e3cf0c8dab144205b94eb134e01cf",
+    "size_bytes": 676,
+    "fetched_utc": "2026-12-03T00:29:21+00:00",
+    "status_code": 200
+  },
+  "pdb/3DW8.cif": {
+    "url": "https://files.rcsb.org/download/3DW8.cif",
+    "method": "GET",
+    "sha256": "871a61993ab1b2726ece8a0ca06c80865eb9ec221285f12973979f60379cd966",
+    "size_bytes": 2127179,
+    "fetched_utc": "2026-12-03T00:32:21+00:00",
+    "status_code": 200
+  },
+  "pdb/8SO0.cif": {
+    "url": "https://files.rcsb.org/download/8SO0.cif",
+    "method": "GET",
+    "sha256": "9068c5764ccea0781a96508cf07b0b447b30964bb4df010910ec18142497b0ea",
+    "size_bytes": 2374641,
+    "fetched_utc": "2026-12-03T00:32:22+00:00",
+    "status_code": 200
+  },
+  "pdb/9C6B.cif": {
+    "url": "https://files.rcsb.org/download/9C6B.cif",
+    "method": "GET",
+    "sha256": "392023bb1b3e51de4bccd95d952137a5a0dd489cc666786677c0434ac15fa5ab",
+    "size_bytes": 1141505,
+    "fetched_utc": "2026-12-03T00:32:23+00:00",
+    "status_code": 200
+  },
+  "pdb/9MZW.cif": {
+    "url": "https://files.rcsb.org/download/9MZW.cif",
+    "method": "GET",
+    "sha256": "072eb97d7163e46c169411f9a2ee5e5e170dea9ed8c9ac500ec902dd1a4436cb",
+    "size_bytes": 1069629,
+    "fetched_utc": "2026-12-03T00:32:24+00:00",
+    "status_code": 200
+  },
+  "rcsb/metadata_P63151_entries.json": {
+    "url": "https://data.rcsb.org/graphql",
+    "method": "POST",
+    "sha256": "afb347dda0d00c2e7bc214dbd7bc95215b5f6f79ef6c7f2f5b4cd54e590e3db2",
+    "size_bytes": 16771,
+    "fetched_utc": "2026-12-03T00:30:17+00:00",
+    "status_code": 200
+  },
+  "rcsb/search_P63151.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "f849b9cb99402bf090cd8497e5584d20b97049258fb50f5a2a9b49c71ac41e7c",
+    "size_bytes": 647,
+    "fetched_utc": "2026-12-03T00:29:09+00:00",
+    "status_code": 200
+  },
+  "rcsb/search_Q00005.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0,
+    "fetched_utc": "2026-12-03T00:29:09+00:00",
+    "status_code": 204
+  },
+  "rcsb/search_Q66LE6.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0,
+    "fetched_utc": "2026-12-03T00:29:10+00:00",
+    "status_code": 204
+  },
+  "rcsb/search_Q9Y2T4.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0,
+    "fetched_utc": "2026-12-03T00:29:09+00:00",
+    "status_code": 204
+  },
+  "rcsb/seqsearch_Q00005_id80.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "2249b752a288fbf703fe13df073d3b684173cadbf5de3e2658018dc37c5533a6",
+    "size_bytes": 676,
+    "fetched_utc": "2026-12-03T00:30:16+00:00",
+    "status_code": 200
+  },
+  "rcsb/seqsearch_Q00005_id90.json": {
+    "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "method": "POST",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0,
+    "fetched_utc": "2026-12-03T00:30:16+00:00",
+    "status_code": 204
+  },
+  "uniprot/P30153.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/P30153.json",
+    "method": "GET",
+    "sha256": "aa2577690672cc11562ccd3acf70e62338a3202f4e9a8a05db0ae447bf55c7e0",
+    "size_bytes": 109727,
+    "fetched_utc": "2026-12-03T00:28:59+00:00",
+    "status_code": 200
+  },
+  "uniprot/P63151.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/P63151.json",
+    "method": "GET",
+    "sha256": "dd2aecd756b691694b56d3a88faf1b9e3407a556ce06007a86fce14874fbb871",
+    "size_bytes": 51609,
+    "fetched_utc": "2026-12-03T00:28:57+00:00",
+    "status_code": 200
+  },
+  "uniprot/P67775.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/P67775.json",
+    "method": "GET",
+    "sha256": "5fb58b2137cad1167fcf4a160ea7b41bf9f137727541df2e3ecac0bcbddf1dec",
+    "size_bytes": 124128,
+    "fetched_utc": "2026-12-03T00:29:00+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-1.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-1.fasta",
+    "method": "GET",
+    "sha256": "7e3882c89585b814bdaae7b632ccdfac0d13caf6717653f984039d565b9511dd",
+    "size_bytes": 604,
+    "fetched_utc": "2026-12-03T00:28:54+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-2.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-2.fasta",
+    "method": "GET",
+    "sha256": "e4421a9fbebdf56059617abeb22062c381d44bbb03663cf00eed6df37e3bbad0",
+    "size_bytes": 607,
+    "fetched_utc": "2026-12-03T00:28:55+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-3.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-3.fasta",
+    "method": "GET",
+    "sha256": "97ef7f12b769b151c6736344a58b30bfa965bcd4c82adf13c6085536d90a3693",
+    "size_bytes": 610,
+    "fetched_utc": "2026-12-03T00:28:55+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-4.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-4.fasta",
+    "method": "GET",
+    "sha256": "64b41bd242209b7371c37c902c6fd06870a68fddc339c16b28d96d56ef583563",
+    "size_bytes": 663,
+    "fetched_utc": "2026-12-03T00:28:55+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-5.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-5.fasta",
+    "method": "GET",
+    "sha256": "3a3d7a15bc959fc993e4be102858a676b73b8f0b9dfb56c3d95b41b3af420175",
+    "size_bytes": 671,
+    "fetched_utc": "2026-12-03T00:28:56+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-6.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-6.fasta",
+    "method": "GET",
+    "sha256": "7710f3470361542b9284e4aec9ebfbdb605fc0cb348e0865e38e7fbdaddcd2cb",
+    "size_bytes": 593,
+    "fetched_utc": "2026-12-03T00:28:56+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005-7.fasta": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005-7.fasta",
+    "method": "GET",
+    "sha256": "89e6ea0049ef3d2a83483a2eae5ca922eefd1169d962f1360aa7f58f85a18838",
+    "size_bytes": 712,
+    "fetched_utc": "2026-12-03T00:28:57+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q00005.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q00005.json",
+    "method": "GET",
+    "sha256": "d9f8520129ae0f5be2b0ea8d9fdbba189dbbef9c0ac66ce620265386e22f5212",
+    "size_bytes": 44573,
+    "fetched_utc": "2026-12-03T00:28:54+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q66LE6.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q66LE6.json",
+    "method": "GET",
+    "sha256": "0d460a8ae980d8caae69d5c6422638f3e1b7ee99df4119ae75f2d7c92498ec6d",
+    "size_bytes": 24230,
+    "fetched_utc": "2026-12-03T00:28:58+00:00",
+    "status_code": 200
+  },
+  "uniprot/Q9Y2T4.json": {
+    "url": "https://rest.uniprot.org/uniprotkb/Q9Y2T4.json",
+    "method": "GET",
+    "sha256": "bd0cd5af0e90673609ba637d14345d68318565e652da9746b30201944b1d2e5d",
+    "size_bytes": 28075,
+    "fetched_utc": "2026-12-03T00:28:58+00:00",
+    "status_code": 200
+  }
+}

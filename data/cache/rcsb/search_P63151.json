@@ -1,0 +1,36 @@
+{
+  "query_id" : "bf2fdd97-982a-4dc3-9e93-f6ec97b7ebe8",
+  "result_type" : "entry",
+  "total_count" : 10,
+  "result_set" : [ {
+    "identifier" : "3DW8",
+    "score" : 1.0
+  }, {
+    "identifier" : "8SO0",
+    "score" : 1.0
+  }, {
+    "identifier" : "8TTB",
+    "score" : 1.0
+  }, {
+    "identifier" : "8TWE",
+    "score" : 1.0
+  }, {
+    "identifier" : "8UO5",
+    "score" : 1.0
+  }, {
+    "identifier" : "9C6B",
+    "score" : 1.0
+  }, {
+    "identifier" : "9C7T",
+    "score" : 1.0
+  }, {
+    "identifier" : "9MZW",
+    "score" : 1.0
+  }, {
+    "identifier" : "9N0Y",
+    "score" : 1.0
+  }, {
+    "identifier" : "9N0Z",
+    "score" : 1.0
+  } ]
+}

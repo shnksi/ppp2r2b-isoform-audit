@@ -1,0 +1,10 @@
+zone_name	b55a_residue_count	aligned_pair_count	identical_count	identity_pct	overlap_with_alt_nterm	notes
+Alternatively spliced N-terminal region (B55a 1-27 / B55b 1-23)	27	4	3	11.11	27	Divergent N-terminal exon prior to invariant ADIIST core (27 aa in B55a, 23 aa in B55b-1; 4 aligned non-gap pairs, 3 identical: M1/M1, A2/A21, E27/E23; 1 mismatch: G3/T22)
+Invariant WD40 core (all 420 residues, B55a 28-447)	420	420	375	89.29	0	100% shared across all 7 PPP2R2B isoforms
+Non-interface WD40 core (excluding A/C/D contacts)	321	321	285	88.79	0	WD40 propeller residues outside <4.5 A contact with PP2A-A, PP2A-C, p107, or FAM122A
+PP2A-A (PPP2R1A) scaffold interface (union across 4 PDBs)	48	48	42	87.5	0	Direct <4.5 A heavy-atom contacts with PR65alpha scaffold subunit
+PP2A-C (PPP2CA) catalytic interface (Cryo-EM union: 8SO0/9C6B/9MZW)	31	31	28	90.32	0	Includes methylated PPP2CA C-terminal tail (294-309) absent in X-ray 3DW8
+p107 (RBL1) substrate interface (9C6B chain D)	23	23	23	100.0	0	Physiological substrate bound in B55 substrate groove (2.60 A Cryo-EM)
+FAM122A inhibitor interface (8SO0 chain D)	17	17	17	100.0	0	Physiological PP2A-B55 inhibitor peptide (2.80 A Cryo-EM)
+Substrate/inhibitor contact union (9C6B D U 8SO0 D)	28	28	28	100.0	0	Combined experimentally resolved B55 substrate/inhibitor pocket
+Classical acidic substrate-binding groove (Xu et al. 2008)	9	9	9	100.0	1	9 acidic residues (E27, E93, E94, D116, D197, E223, E283, E338, D340); note E27 maps to Q00005-1 E23 (replaced by K12 in Q00005-6)

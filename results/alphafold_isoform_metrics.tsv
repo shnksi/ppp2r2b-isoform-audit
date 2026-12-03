@@ -1,0 +1,9 @@
+uniprot_accession	entry_id	model_version	length_aa	nterm_length_aa	core_start_1based	core_length_aa	global_plddt_api	nterm_plddt_mean	nterm_plddt_median	nterm_plddt_min	nterm_plddt_max	nterm_frac_very_low_lt50	nterm_frac_confident_ge70	core_plddt_mean	core_plddt_median	core_frac_very_high_ge90	intra_core_pae_mean	intra_nterm_pae_mean	inter_nterm_core_pae_mean	inter_nterm_core_pae_median	nterm_residues_contacting_core	core_ca_rmsd_vs_9c6b	core_ca_aligned_count	velcro_ca_rmsd_vs_9c6b
+Q00005	AF-Q00005-F1	6	443	23	24	420	90.5	40.57	32.88	25.69	92.69	0.8261	0.087	93.22	96.31	0.819	5.8	12.97	23.23	27.0	3	1.0	414	
+Q00005-2	AF-Q00005-2-F1	6	446	26	27	420	90.44	60.66	60.56	40.88	87.81	0.2308	0.2308	92.27	95.44	0.7619	5.99	13.73	19.2	19.0	15	1.59	414	
+Q00005-3	AF-Q00005-3-F1	6	449	29	30	420	91.94	67.95	72.75	29.83	93.75	0.3103	0.5517	93.59	96.59	0.8119	5.77	13.41	13.67	11.0	21	1.66	414	0.69
+Q00005-4	AF-Q00005-4-F1	6	501	81	82	420	84.44	41.23	32.41	23.83	90.88	0.7654	0.1358	92.78	95.81	0.8024	6.18	21.63	22.73	26.0	22	1.2	414	
+Q00005-5	AF-Q00005-5-F1	6	509	89	90	420	83.5	40.67	32.72	24.73	88.69	0.7865	0.1236	92.6	95.94	0.7619	6.37	21.91	23.39	28.0	20	1.67	414	
+Q00005-6	AF-Q00005-6-F1	6	432	12	13	420	91.94	48.21	38.52	30.97	90.81	0.6667	0.1667	93.19	96.34	0.8167	6.1	7.25	19.63	21.0	3	1.02	414	
+Q00005-7	AF-Q00005-7-F1	6	549	129	130	420	79.62	38.33	33.03	24.11	88.38	0.8527	0.062	92.27	95.66	0.7476	6.3	23.69	25.19	28.0	21	1.64	414	
+P63151	AF-P63151-F1	6	447	27	28	420	92.31	71.3	82.31	28.44	94.25	0.2593	0.7037	93.63	96.62	0.8119	5.96	11.41	11.84	8.0	15	1.46	414	0.39
